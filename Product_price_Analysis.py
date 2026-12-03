@@ -1,6 +1,6 @@
 import pandas as pd
 
-#product data
+#Product data
 data = {
     "product" : ["Laptop", "Mouse", "Keyboard", "Monitor", "Printer", "Headphones"],
     "Category" : ["Electronics", "Accessories", "Accessories", "Electronics", "Electronics", "Accessories"],
